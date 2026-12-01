@@ -3,10 +3,10 @@
     {
       "regions": [
         {
-          "issued": "2026-11-30T11:30:00+00:00",
-          "today": "Cloudy, wet and windy today with widespread rain for a time. The rain will become lighter and patchier through the afternoon and evening. Some patchy mist and hill fog also, with coastal fog on parts of the south coast later. Highest temperatures of 12 or 13 degrees. Fresh to strong and gusty southerly winds, reaching gale force at times on the south coast, will ease moderate to fresh later today.",
-          "tonight": "Remaining cloudy overnight. Mostly dry at first with patchy light drizzle, but further spells of rain will spread from the west overnight. Mild with lowest temperatures of 10 to 13 degrees, in moderate southerly winds, fresher at times near the south coast.",
-          "tomorrow": "Dull and damp on Tuesday with widespread rain and drizzle, heavy at times. Drier conditions will develop in the west and northwest during the late afternoon and evening, but rain will linger elsewhere. Highest temperatures of 12 to 14 degrees. Moderate south to southwest winds, fresher at times near the south coast, will gradually veer nothwesterly during the afternoon and evening and ease.",
+          "issued": "2026-12-01T05:30:00+00:00",
+          "today": "Dull and damp today with patchy rain, drizzle, mist and fog at first. More persistent rain will develop by afternoon. Mild with afternoon temperatures of 11 to 13 degrees but it will quickly turn cooler in the late afternoon and evening. Moderate to fresh southerly winds will veer northwesterly and ease later.",
+          "tonight": "A wet start tonight with outbreaks of rain and drizzle, gradually clearing southeastwards overnight. Clearer, drier conditions will follow from the northwest. Becoming colder as the rain clears with lowest temperatures of 0 to 5 degrees, mildest near east and southeast coasts and coldest in the midlands. Frost will develop in a light northwesterly breeze.",
+          "tomorrow": "A cooler, largely sunny day with a light variable breeze. Highest temperatures of 7 to 9 degrees.",
           "solar_uv": "Low."
         }
       ]
