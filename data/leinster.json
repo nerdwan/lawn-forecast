@@ -3,10 +3,10 @@
     {
       "regions": [
         {
-          "issued": "2026-12-01T05:30:00+00:00",
-          "today": "Dull and damp today with patchy rain, drizzle, mist and fog at first. More persistent rain will develop by afternoon. Mild with afternoon temperatures of 11 to 13 degrees but it will quickly turn cooler in the late afternoon and evening. Moderate to fresh southerly winds will veer northwesterly and ease later.",
-          "tonight": "A wet start tonight with outbreaks of rain and drizzle, gradually clearing southeastwards overnight. Clearer, drier conditions will follow from the northwest. Becoming colder as the rain clears with lowest temperatures of 0 to 5 degrees, mildest near east and southeast coasts and coldest in the midlands. Frost will develop in a light northwesterly breeze.",
-          "tomorrow": "A cooler, largely sunny day with a light variable breeze. Highest temperatures of 7 to 9 degrees.",
+          "issued": "2026-12-02T05:30:00+00:00",
+          "today": "Today will be dry with sunny spells. Highest temperatures of 7 or 10 degrees with light and variable winds.",
+          "tonight": "Tonight will be cold and dry with largely clear skies and light winds. Patches of mist and fog will develop in some areas. Frost and icy stretches will form as temperatures fall to between -2 and +3 degrees.",
+          "tomorrow": "Frost, mist and fog will clear tomorrow morning. Dry with sunny spells at first, but cloud will increase through the day and patches of light rain or drizzle will develop. Highest temperatures of 5 to 10 degrees, mildest in the east and southeast, with a light and variable breeze.",
           "solar_uv": "Low."
         }
       ]
