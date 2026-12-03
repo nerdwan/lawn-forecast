@@ -3,11 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2026-12-02T05:30:00+00:00",
-          "today": "Today will be dry with sunny spells. Highest temperatures of 7 or 10 degrees with light and variable winds.",
-          "tonight": "Tonight will be cold and dry with largely clear skies and light winds. Patches of mist and fog will develop in some areas. Frost and icy stretches will form as temperatures fall to between -2 and +3 degrees.",
-          "tomorrow": "Frost, mist and fog will clear tomorrow morning. Dry with sunny spells at first, but cloud will increase through the day and patches of light rain or drizzle will develop. Highest temperatures of 5 to 10 degrees, mildest in the east and southeast, with a light and variable breeze.",
-          "solar_uv": "Low."
+          "issued": "2026-12-03T05:30:00+00:00",
+          "today": "It will be a cold start with frost, mist and fog patches. Dry with some sunny spells at first, but cloud will increase through the day and patches of light rain or drizzle will develop in the south and east of the province. Highest temperatures will range from 5 to 10 degrees, mildest near the coast, with a light, variable or southeasterly breeze.",
+          "tonight": "Becoming cloudy and misty tonight with scattered outbreaks of rain or drizzle. Isolated fog patches developing in a light southeasterly wind. Lowest temperatures of 1 to 6 degrees generally but milder towards the southern coasts.",
+          "tomorrow": "Any mist and fog will clear most parts through the morning leaving a mostly cloudy day with scattered outbreaks of rain or drizzle. The odd sunny spell will develop through the day. Patches of mist and fog developing once again through the evening. Highest temperatures of 8 to 12 degrees in light to moderate southeasterly winds.",
+          "solar_uv": "Low"
         }
       ]
     }
