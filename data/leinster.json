@@ -3,11 +3,10 @@
     {
       "regions": [
         {
-          "issued": "2026-12-04T03:30:00+00:00",
-          "today": "Scattered outbreaks of rain or drizzle today. The odd sunny spell will develop through the day, especially later on. Highest temperatures of 9 to 12 degrees in light to moderate southeasterly winds.",
-          "tonight": "Tonight will mostly dry with cloud and some clear spells and just a little drizzle. Some patches of mist and fog too. Lowest temperatures of 4 to 8 degrees with light to moderate southerly winds or variable winds.",
-          "tomorrow": "Tomorrow will be cloudy with outbreaks of rain developing. Becoming mostly dry in the north later. Highest temperatures of 9 to 11 degrees with light variable winds, becoming light to moderate north to northeast in northern areas later.",
-          "solar_uv": "Low"
+          "issued": "2026-12-04T17:00:00+00:00",
+          "tonight": "Cloudy this evening and early tonight with some patches of drizzle, mist and fog. Rain in some northern parts by morning. Lowest temperatures of 4 to 8 degrees, with light to moderate southerly or variable winds.",
+          "tomorrow": "Tomorrow, outbreaks of rain will move southeastwards over the province during the morning and afternoon. While drier and brighter conditions will develop further north in the afternoon, the rain will linger over the southern half of the province for much of the day. Highest temperatures of 8 to 11 degrees, with light northerly or variable winds.",
+          "solar_uv": "Low."
         }
       ]
     }
