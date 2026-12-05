@@ -3,10 +3,9 @@
     {
       "regions": [
         {
-          "issued": "2026-12-05T05:00:00+00:00",
-          "today": "Damp and cloudy this morning with some lingering light rain or drizzle gently passing over this morning. Some isolated clear and dry spells will develop later in the afternoon but staying quite cloudy overall. Some more persistent mist and drizzle will affect southern counties too. Light winds generally and highs of 8 to 12 degrees.",
-          "tonight": "Staying cloudy tonight with patchy light rain or drizzle along southern counites. Low of 6 to 9 degrees but a lot cooler in the north with lows of 2 to 5 degrees.",
-          "tomorrow": "Cloudy and misty to start with some patchy light rain or drizzle. Staying cloudy and damp through to the afternoon with widespread mist and drizzle. Southerly winds and mild with highs of 9 to 12 degrees.",
+          "issued": "2026-12-05T17:30:00+00:00",
+          "tonight": "Mostly cloudy tonight with patchy light rain or drizzle. Low of 6 to 9 degrees but colder in the north with lows of 2 to 5 degrees.",
+          "tomorrow": "Becoming cloudy everywhere with some patchy light rain or drizzle throughout the day. Southerly winds and mild with highs of 9 to 12 degrees.",
           "solar_uv": "Low"
         }
       ]
