@@ -3,10 +3,10 @@
     {
       "regions": [
         {
-          "issued": "2026-12-07T13:30:00+00:00",
-          "today": "A mostly cloudy but dry day with just the odd patch of light rain, drizzle or mist. Highest temperatures of 9 to 12 degrees, with light southerly winds.",
-          "tonight": "Dry at first tonight, with a mix of cloud and clear spells, and just the odd patch of drizzle and mist.Cloud will build from the west through the night and more persistent outbreaks of rain and drizzle will feed in towards morning. Lowest temperatures of 5 to 9 degrees with light to moderate southerly winds.",
-          "tomorrow": "Tuesday will be a cloudy day with patchy light rain and drizzle clearing eastwards through the morning, with just some patchy drizzle and mist in the afternoon. Highest temperatures of 9 to 12 degrees in light to moderate southwest to west winds.",
+          "issued": "2026-12-07T17:30:00+00:00",
+          "today": "Cloudy but mostly dry this evening with just the occasional patch of light rain or drizzle. Light southerly winds.",
+          "tonight": "Dry at first tonight. Cloud will build from the west overnight and outbreaks of light rain and drizzle will develop later in the night. Lowest temperatures of 5 to 9 degrees with light to moderate southerly winds.",
+          "tomorrow": "Tomorrow, Tuesday, will be a cloudy day with light rain and drizzle clearing eastwards through the morning. Becoming mainly dry for the afternoon with just some patchy drizzle. Highest temperatures of 10 to 12 degrees in light to moderate westerly winds.",
           "solar_uv": "Low."
         }
       ]
