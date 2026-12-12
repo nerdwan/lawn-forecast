@@ -3,11 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2026-12-11T16:30:00+00:00",
-          "today": "It`ll be mostly cloudy this afternoon and evening with patchy light rain or drizzle at times, along with mist and hill fog, in light and variable winds.",
-          "tonight": "Tonight will be cloudy and misty with areas of fog. Outbreaks of rain or drizzle will move eastwards across the province overnight. Lowest temperatures of 3 to 8 degrees, coldest in the northeast, with a light to moderate southerly or variable wind.",
-          "tomorrow": "Tomorrow morning and afternoon will be cloudy and misty with spells of rain moving eastwards across the region. There\u2019ll be some fog too. The rain will give way to clear spells and scattered showers by evening. It\u2019ll be breezy at times with a moderate to fresh west to southwest wind developing. Highest temperatures of 11 to 14 degrees.",
-          "solar_uv": "Low on Saturday and Sunday."
+          "issued": "2026-12-12T16:30:00+00:00",
+          "today": "Outbreaks of rain and drizzle will continue to track eastwards through this afternoon and early evening with clear spells and well scattered showers following, with mostly moderate, occasionally fresh southwesterly winds.",
+          "tonight": "Tonight will be dry with clear spells at first but cloud will build through the night. Lowest temperatures of 4 to 8 degrees with a light to moderate west to southwest wind.",
+          "tomorrow": "Starting off mainly dry with hazy sunny spells tomorrow but turning cloudy through the afternoon with patchy drizzle spreading from the west through the afternoon and evening. Highest temperatures of 9 to 12 degrees with a moderate to fresh southwesterly wind.",
+          "solar_uv": "Low on Sunday and Monday."
         }
       ]
     }
