@@ -3,11 +3,10 @@
     {
       "regions": [
         {
-          "issued": "2026-12-13T06:00:00+00:00",
-          "today": "Generally cloudy but with some bright or sunny spells locally too. Overall cloudy with patchy outbreaks of rain and drizzle during the afternoon and evening. Many parts of the south will stay dry for daylight hours however. Highest temperatures of 10 to 12 degrees in a freshening southwest wind.",
-          "tonight": "Tonight will be cloudy and breezy with scattered outbreaks of rain and drizzle developing. Some hill, mist and coastal fog too. Lowest temperatures of 7 to 9 degrees in a fresh to strong southwesterly wind",
-          "tomorrow": "Monday morning will be dull and rather breezy with scattered rain and drizzle. Hill, mist and coastal fog too. Whiel the rain will ease it will stay damp and murky for the day. Highest temperatures of 12 or 13 degrees. Fresh southwesterly winds will moderate through the day.",
-          "pollen": "Low",
+          "issued": "2026-12-13T15:30:00+00:00",
+          "today": "Cloud and rain will continue to spread eastwards this evening, with rain possibly heavy in places in moderate to fresh southwesterly winds.",
+          "tonight": "Cloudy and breezy, with scattered outbreaks of rain and drizzle continuing. Some hill mist and coastal fog will also develop, with heavy rain at times in the west. Minimum temperatures of 7 to 9 degrees in fresh to strong southwesterly winds.",
+          "tomorrow": "Dull and rather breezy to start the day, with scattered outbreaks of rain and drizzle during the morning. Hill mist and fog will also persist in places. Although the rain will gradually ease, it will remain damp and murky throughout the day. Maximum temperatures of 12 to 13 degrees, with fresh southwesterly winds moderating through the day.",
           "solar_uv": "Low"
         }
       ]
