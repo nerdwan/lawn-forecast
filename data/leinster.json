@@ -3,10 +3,10 @@
     {
       "regions": [
         {
-          "issued": "2026-12-14T17:30:00+00:00",
-          "today": "Dry for most this evening as a few patchy outbreaks of rain and drizzle continue to clear southeastwards. Moderate to fresh southwesterly winds will continue to ease.",
-          "tonight": "Mostly cloudy tonight with some rain and drizzle at times, mostly for the south of the province towards morning. Some mist and hill fog too. Temperatures will not fall below 7 to 10 degrees in light to moderate southwesterly winds.",
-          "tomorrow": "Mostly dry but cloudy to start tomorrow. Rain will extend from the south through the morning and early afternoon. Highest temperatures of 9 to 13 degrees, coolest in the north of the province, with light to moderate southerly winds, increasing fresh to strong for the southern half of the province through the afternoon before easing westerly in the evening.",
+          "issued": "2026-12-15T12:30:00+00:00",
+          "today": "Cloudy with rain and drizzle persisting for much of the day. Patches of mist and fog too. Highest temperatures of 9 to 13 degrees, coolest in the north of the province, with light to moderate southerly winds, increasing fresh to strong in the south of the province through the afternoon before easing westerly in the evening.",
+          "tonight": "Cloudy with patchy rain and drizzle, gradually clearing eastwards but lingering in parts of the southeast towards morning. Scattered showers will follow from the west. Lowest temperatures of 4 to 7 degrees in mostly light southwesterly breezes.",
+          "tomorrow": "Mostly cloudy to start. Turning brighter with sunny spells developing through the morning and occasional showers feeding in from the west. Highest temperatures of 7 to 9 degrees in a light to moderate southwesterly wind.",
           "solar_uv": "Low."
         }
       ]
