@@ -3,10 +3,10 @@
     {
       "regions": [
         {
-          "issued": "2026-12-16T05:30:00+00:00",
-          "today": "Any lingering rain in the southeast will clear early this morning. Otherwise it will be a mostly bright day with sunny spells and scattered showers. Cooler than recent days, with highest temperatures of 5 to 9 degrees and light to moderate southwesterly breezes.",
-          "tonight": "Clear spells and scattered showers at first tonight, with cloud building from the west overnight. Lowest temperatures of 2 to 7 degrees with light southerly winds increasing moderate, occasionally fresh by morning.",
-          "tomorrow": "Turning wet and breezy with rain, heavy at times, extending eastwards through the morning and early afternoon. Highest temperatures of 9 to 11 degrees with fresh and gusty southerly winds, stronger near coasts.",
+          "issued": "2026-12-16T17:00:00+00:00",
+          "today": "A mix of clear spells and scattered showers in the midlands. Light to moderate southwesterly breezes.",
+          "tonight": "Clear spells and scattered showers, mainly in the west at first tonight, with cloud building from the west overnight. Lowest temperatures of 2 to 7 degrees with light southerly winds increasing moderate, occasionally fresh by morning.",
+          "tomorrow": "Turning wet and breezy with rain, heavy at times, extending eastwards through the morning and afternoon. Highest temperatures of 9 to 11 degrees withfresh to strong and gusty southerly winds, reaching near gale to gale force for a time in some coastal parts, veering southwest as the rain clears and decreasing mostly moderate to fresh.",
           "solar_uv": "Low."
         }
       ]
