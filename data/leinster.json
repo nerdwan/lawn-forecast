@@ -3,11 +3,12 @@
     {
       "regions": [
         {
-          "issued": "2026-12-16T17:00:00+00:00",
-          "today": "A mix of clear spells and scattered showers in the midlands. Light to moderate southwesterly breezes.",
-          "tonight": "Clear spells and scattered showers, mainly in the west at first tonight, with cloud building from the west overnight. Lowest temperatures of 2 to 7 degrees with light southerly winds increasing moderate, occasionally fresh by morning.",
-          "tomorrow": "Turning wet and breezy with rain, heavy at times, extending eastwards through the morning and afternoon. Highest temperatures of 9 to 11 degrees withfresh to strong and gusty southerly winds, reaching near gale to gale force for a time in some coastal parts, veering southwest as the rain clears and decreasing mostly moderate to fresh.",
-          "solar_uv": "Low."
+          "issued": "2026-12-17T07:30:00+00:00",
+          "today": "Today will start off mainly dry across Leinster. Through the late morning and early afternoon, rain will spread eastwards to all areas, heavy at times with localised flooding. It will become windy with fresh to strong southerly winds. Rain will clear eastwards through the evening. Winds will become southwesterly as rain clears and decrease moderate to fresh. Highest temperatures of 9 or 10 degrees.",
+          "tonight": "Tonight, there\u2019ll showers or longer spells of rain, mainly further west. Moderate to fresh southerly winds will veer west to southwest and ease mostly moderate. Lowest temperatures of 3 to 7 degrees.",
+          "tomorrow": "Friday morning will bring bright or sunny spells and scattered showers, which will mostly die out by noon. During the late afternoon, rain will develop in the west and will quickly spread to all areas through the late afternoon and evening. Highest temperatures of 8 to 9 degrees with moderate west to southwest winds, becoming southerly in the afternoon and increasing mostly fresh, strong in coastal areas.",
+          "pollen": "Nil",
+          "solar_uv": "Nil"
         }
       ]
     }
