@@ -3,11 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2026-12-18T05:00:00+00:00",
-          "today": "There'll be some bright or sunny spells and scattered showers this morning, with the showers becoming isolated by noon. Cloud will increase from the west through the afternoon, with rain spreading from the west in the evening. Highest temperatures of 7 to 10 degrees with mostly moderate west to southwest winds, becoming southerly in the afternoon and freshening later.",
-          "tonight": "It'll start off wet and windy tonight with persistent and at times heavy rain and with fresh to strong and gusty south to southeast winds, reaching near gale to gale force in some coastal parts. The rain will clear northeastwards overnight with clear spells and showers following, some heavy and of hail, with a slight chance of thunder, the showers most frequent further south. Lowest temperatures of 1 to 6 degrees, with the winds veering southerly as the rain clears and easing mostly light to moderate, still a little fresh along southern coasts. A few isolated mist and fog patches are likely to form later too.",
-          "tomorrow": "Tomorrow, Saturday, will bring sunshine and scattered heavy, slow-moving showers, some of those of hail, with the chance of thunder. Highest temperatures of 7 to 10 degrees in mostly light variable breezes, with the winds becoming mainly light to moderate northerly through the afternoon.",
-          "solar_uv": "Low."
+          "issued": "2026-12-18T16:30:00+00:00",
+          "today": "Cloudy for the rest of today with outbreaks of rain spreading from the southwest to all parts by early evening. The rain will be heavy in places. Moderate southerly winds will freshen, with strong to near gale force winds developing along the south coast.",
+          "tonight": "Wet and windy at first tonight with outbreaks of rain and fresh to strong and gusty south to southeast winds, reaching near gale or gale force in some coastal parts. The rain will be persistent and heavy at times, but will give way to clear spells and scattered showers overnight. Some of the showers will be heavy and of hail, with a slight chance of thunder. Winds will become mostly light to moderate southerly as the rain clears, but remain fresh for a time on the south coast. Mild at first, but dipping to between 2 and 6 degrees in the clearance. A few isolated mist and fog patches may form also.",
+          "tomorrow": "Saturday will bring a mix of sunny spells and scattered showers. Some will be heavy and slow-moving, with hail and a chance of thunder. Highest temperatures of 7 to 10 degrees. Mostly light variable breezes will become light to moderate northerly through the afternoon.",
+          "solar_uv": "Low"
         }
       ]
     }
