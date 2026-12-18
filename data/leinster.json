@@ -3,10 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2026-12-17T17:30:00+00:00",
-          "tonight": "Tonight, there\u2019ll be showers or longer spells of rain, mainly further west. Moderate to fresh southerly winds will veer west to southwest and ease mostly moderate. Lowest temperatures of 3 to 7 degrees.",
-          "tomorrow": "Friday morning will bring bright or sunny spells and scattered showers, which will mostly die out by noon. During the late afternoon, rain will develop in the west and will quickly spread to all areas through the late afternoon and evening. Highest temperatures of 8 to 9 degrees with moderate west to southwest winds, becoming southerly in the afternoon and increasing to mostly fresh, strong in coastal areas.",
-          "solar_uv": "Low"
+          "issued": "2026-12-18T05:00:00+00:00",
+          "today": "There'll be some bright or sunny spells and scattered showers this morning, with the showers becoming isolated by noon. Cloud will increase from the west through the afternoon, with rain spreading from the west in the evening. Highest temperatures of 7 to 10 degrees with mostly moderate west to southwest winds, becoming southerly in the afternoon and freshening later.",
+          "tonight": "It'll start off wet and windy tonight with persistent and at times heavy rain and with fresh to strong and gusty south to southeast winds, reaching near gale to gale force in some coastal parts. The rain will clear northeastwards overnight with clear spells and showers following, some heavy and of hail, with a slight chance of thunder, the showers most frequent further south. Lowest temperatures of 1 to 6 degrees, with the winds veering southerly as the rain clears and easing mostly light to moderate, still a little fresh along southern coasts. A few isolated mist and fog patches are likely to form later too.",
+          "tomorrow": "Tomorrow, Saturday, will bring sunshine and scattered heavy, slow-moving showers, some of those of hail, with the chance of thunder. Highest temperatures of 7 to 10 degrees in mostly light variable breezes, with the winds becoming mainly light to moderate northerly through the afternoon.",
+          "solar_uv": "Low."
         }
       ]
     }
