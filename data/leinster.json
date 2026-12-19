@@ -3,11 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2026-12-18T16:30:00+00:00",
-          "today": "Cloudy for the rest of today with outbreaks of rain spreading from the southwest to all parts by early evening. The rain will be heavy in places. Moderate southerly winds will freshen, with strong to near gale force winds developing along the south coast.",
-          "tonight": "Wet and windy at first tonight with outbreaks of rain and fresh to strong and gusty south to southeast winds, reaching near gale or gale force in some coastal parts. The rain will be persistent and heavy at times, but will give way to clear spells and scattered showers overnight. Some of the showers will be heavy and of hail, with a slight chance of thunder. Winds will become mostly light to moderate southerly as the rain clears, but remain fresh for a time on the south coast. Mild at first, but dipping to between 2 and 6 degrees in the clearance. A few isolated mist and fog patches may form also.",
-          "tomorrow": "Saturday will bring a mix of sunny spells and scattered showers. Some will be heavy and slow-moving, with hail and a chance of thunder. Highest temperatures of 7 to 10 degrees. Mostly light variable breezes will become light to moderate northerly through the afternoon.",
-          "solar_uv": "Low"
+          "issued": "2026-12-19T05:00:00+00:00",
+          "today": "There will be a mix of sunny spells and scattered, slow-moving showers, which will be heavy at times with a chance of some hail and lightning, particularly in the southeast of the province. The showers will mainly affect coastal regions with many areas remaining dry for the day. Highest temperatures of 7 to 11 degrees. Light southerly or variable breezes will become light to moderate northerly through the afternoon.",
+          "tonight": "There will be a mix of clear spells and isolated showers early in the night before rain spreads southeastwards across the province, turning heavy at times. The rain will clear the east coast early Sunday morning. Clear spells and a few scattered showers will follow. It will be a windy night with winds becoming north to northwest and increasing fresh to strong and gusty. Lowest temperatures of 3 to 7 degrees generally.",
+          "tomorrow": "The last of the rain will clear from the east coast early on Sunday morning, to leave a mainly dry bright cool day with sunny spells and with just a few isolated showers for a time. Windy at first with fresh to strong and gusty north to northwest winds, but the winds will ease moderate to fresh through the afternoon and evening, becoming light to moderate westerly later. Highest temperatures of 7 to 9 degrees.",
+          "solar_uv": "Low."
         }
       ]
     }
