@@ -3,11 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2026-12-20T17:00:00+00:00",
-          "today": "Dry and cold this evening with frost, in light to moderate westerly winds.",
-          "tonight": "Tonight will start dry with clear spells, but it\u2019ll become cloudy and wet overnight as rain moves in from the west. Lowest temperatures of 0 to 4 degrees early in the night, becoming milder overnight with the rain, in moderate southerly winds.",
-          "tomorrow": "Rain will clear eastwards tomorrow morning and will be followed by sunny spells and blustery showers. Highest afternoon temperatures of 8 or 9 degrees, with moderate to fresh and gusty westerly winds.",
-          "solar_uv": "Low."
+          "issued": "2026-12-21T05:30:00+00:00",
+          "today": "This morning, rain will clear into the Irish Sea with sunny spells and scattered showers following for the rest of the day. Cool and breezy with highest afternoon temperatures of 6 to 8 degrees with moderate to fresh southerly winds veering westerly behind the rain.",
+          "tonight": "Chilly and mostly dry tonight with clear spells and just isolated showers. A touch of frost possible with lowest temperatures of 0 to 3 degrees in light to moderate westerly winds.",
+          "tomorrow": "A bright and mostly dry start to Tuesday with sunny spells and just isolated showers. Turning overcast in the afternoon with patchy light rain and drizzle developing in the evening. Highest afternoon temperatures of 5 to 7 degrees in light to moderate southwest winds.",
+          "solar_uv": "Low"
         }
       ]
     }
