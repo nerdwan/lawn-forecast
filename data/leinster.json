@@ -3,11 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2026-12-23T05:00:00+00:00",
-          "today": "A little windy this morning with fresh southwesterly breezes and a little cloudy too. Largely dry however and this will continue through the afternoon with some hazy sunshine developing as winds ease. Mild overall today with highs of 10 to 14 degrees.",
-          "tonight": "Cloudy generally and largely dry too with winds continuing to ease. Some mist patches forming overnight. Cool at times overnight with lows of 4 to 7 degrees.",
-          "tomorrow": "Cloudy and dull with outbreaks of rain and drizzle drifting across during the morning. Dry weather will follow through for the afternoon however remaining largely overcast. Mild again with highs of 11 to 14 degrees.",
-          "solar_uv": "Low"
+          "issued": "2026-12-23T16:30:00+00:00",
+          "today": "Windy for the rest of the day with fresh southwesterly breezes and a little cloudy too. Largely dry, however, with some bright spells in the south, developing as winds ease.",
+          "tonight": "Generally cloudy and largely dry with winds continuing to ease. Some mist patches forming overnight. Cool at times overnight with lows of 5 to 8 degrees, coolest in the south.",
+          "tomorrow": "Cloudy and dull with outbreaks of rain and drizzle drifting across during the morning. Dry weather will follow through the afternoon, but remaining largely overcast. Mild again with highs of 11 to 14 degrees.",
+          "solar_uv": "Low on Thursday and Friday."
         }
       ]
     }
