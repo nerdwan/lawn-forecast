@@ -3,11 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2026-12-23T16:30:00+00:00",
-          "today": "Windy for the rest of the day with fresh southwesterly breezes and a little cloudy too. Largely dry, however, with some bright spells in the south, developing as winds ease.",
-          "tonight": "Generally cloudy and largely dry with winds continuing to ease. Some mist patches forming overnight. Cool at times overnight with lows of 5 to 8 degrees, coolest in the south.",
-          "tomorrow": "Cloudy and dull with outbreaks of rain and drizzle drifting across during the morning. Dry weather will follow through the afternoon, but remaining largely overcast. Mild again with highs of 11 to 14 degrees.",
-          "solar_uv": "Low on Thursday and Friday."
+          "issued": "2026-12-24T05:00:00+00:00",
+          "today": "Cloudy and breezy today, with patchy rain, drizzle and mist to start. Becoming drier through the morning, though patches of mist and hill fog will linger through the day. Mild with highest temperatures of 12 to 14 degrees in moderate to fresh southwesterly winds.",
+          "tonight": "Continuing cloudy and breezy tonight with occasional patches of light rain, drizzle, mist and hill fog, though the rain will be more persistent in northwestern parts. A very mild night with lowest temperatures of just 10 to 12 degrees in moderate to fresh southwesterly winds.",
+          "tomorrow": "Cloudy and mild tomorrow, with rain and drizzle persisting in the northwest of the province. Drier in the southeast with occasional patches of drizzle and mist. Remaining breezy with moderate to fresh southwesterly winds, and highest temperatures of 12 to 14 degrees.",
+          "solar_uv": "Low."
         }
       ]
     }
