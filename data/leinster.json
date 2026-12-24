@@ -3,11 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2026-12-24T05:00:00+00:00",
-          "today": "Cloudy and breezy today, with patchy rain, drizzle and mist to start. Becoming drier through the morning, though patches of mist and hill fog will linger through the day. Mild with highest temperatures of 12 to 14 degrees in moderate to fresh southwesterly winds.",
-          "tonight": "Continuing cloudy and breezy tonight with occasional patches of light rain, drizzle, mist and hill fog, though the rain will be more persistent in northwestern parts. A very mild night with lowest temperatures of just 10 to 12 degrees in moderate to fresh southwesterly winds.",
-          "tomorrow": "Cloudy and mild tomorrow, with rain and drizzle persisting in the northwest of the province. Drier in the southeast with occasional patches of drizzle and mist. Remaining breezy with moderate to fresh southwesterly winds, and highest temperatures of 12 to 14 degrees.",
-          "solar_uv": "Low."
+          "issued": "2026-12-24T16:30:00+00:00",
+          "today": "Cloudy and breezy this afternoon and evening with patchy rain, drizzle, in moderate to fresh southwesterly winds.",
+          "tonight": "Continuing cloudy and breezy tonight with occasional patches of light rain, drizzle and mist, though the rain will be more persistent in far northwestern parts. A very mild night with lowest temperatures of just 10 to 12 degrees in moderate to fresh southwesterly winds.",
+          "tomorrow": "Christmas day, tomorrow, will be cloudy and mild, with rain and drizzle persisting in the northwest of the province. Drier in the southeast with occasional patches of drizzle and mist. Remaining breezy with moderate to fresh southwesterly winds, and highest temperatures of 12 to 14 degrees.",
+          "solar_uv": "Low on Friday and Saturday."
         }
       ]
     }
