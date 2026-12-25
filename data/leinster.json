@@ -3,10 +3,10 @@
     {
       "regions": [
         {
-          "issued": "2026-12-25T05:30:00+00:00",
-          "today": "Mostly cloudy, but mild, today with outbreaks of rain gradually moving eastwards across the province through the day. The best of any drier, brighter, intervals will be in the southeast earlier in the day. Highest temperatures of 12 to 14 degrees. Breezy to start, with moderate to fresh southwesterly winds, easing with the passage of the rain.",
-          "tonight": "A wet night with patchy outbreaks of rain becoming more persistent early in the night, and turning heavy at times. Lowest temperatures of 5 to 9 degrees, in light to moderate southwesterly winds.",
-          "tomorrow": "St. Stephen's Day will be wet to start with the rain clearing southeastwards through the afternoon. Turning brighter with scattered showers and sunny spells following. Some of the showers may be heavy with a chance of hail. Cooler than previous days with highest afternoon temperatures of 6 to 9 degrees, in moderate to fresh southwest to west winds.",
+          "issued": "2026-12-25T16:00:00+00:00",
+          "today": "Cloudy and mild this evening with outbreaks of rain and drizzle slowly moving eastwards across the province. Southwesterly winds will be light to moderate.",
+          "tonight": "A wet night with outbreaks of rain becoming widespread and persistent early on, and turning heavy at times. Lowest temperatures of 7 to 11 degrees, mildest in the southeast, in light to moderate southwesterly winds.",
+          "tomorrow": "St. Stephen's Day will be wet to start with the rain clearing southeastwards through the afternoon. Turning brighter with scattered showers and sunny spells following. Some of the showers may be heavy with a chance of hail. Cooler than previous days with highest afternoon temperatures of 6 to 9 degrees, in moderate to fresh southwest to west winds. There will again be a risk of wave overtopping at times of high tide.",
           "solar_uv": "Low."
         }
       ]
