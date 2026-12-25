@@ -3,11 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2026-12-24T16:30:00+00:00",
-          "today": "Cloudy and breezy this afternoon and evening with patchy rain, drizzle, in moderate to fresh southwesterly winds.",
-          "tonight": "Continuing cloudy and breezy tonight with occasional patches of light rain, drizzle and mist, though the rain will be more persistent in far northwestern parts. A very mild night with lowest temperatures of just 10 to 12 degrees in moderate to fresh southwesterly winds.",
-          "tomorrow": "Christmas day, tomorrow, will be cloudy and mild, with rain and drizzle persisting in the northwest of the province. Drier in the southeast with occasional patches of drizzle and mist. Remaining breezy with moderate to fresh southwesterly winds, and highest temperatures of 12 to 14 degrees.",
-          "solar_uv": "Low on Friday and Saturday."
+          "issued": "2026-12-25T05:30:00+00:00",
+          "today": "Mostly cloudy, but mild, today with outbreaks of rain gradually moving eastwards across the province through the day. The best of any drier, brighter, intervals will be in the southeast earlier in the day. Highest temperatures of 12 to 14 degrees. Breezy to start, with moderate to fresh southwesterly winds, easing with the passage of the rain.",
+          "tonight": "A wet night with patchy outbreaks of rain becoming more persistent early in the night, and turning heavy at times. Lowest temperatures of 5 to 9 degrees, in light to moderate southwesterly winds.",
+          "tomorrow": "St. Stephen's Day will be wet to start with the rain clearing southeastwards through the afternoon. Turning brighter with scattered showers and sunny spells following. Some of the showers may be heavy with a chance of hail. Cooler than previous days with highest afternoon temperatures of 6 to 9 degrees, in moderate to fresh southwest to west winds.",
+          "solar_uv": "Low."
         }
       ]
     }
