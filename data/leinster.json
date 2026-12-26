@@ -3,11 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2026-12-25T16:00:00+00:00",
-          "today": "Cloudy and mild this evening with outbreaks of rain and drizzle slowly moving eastwards across the province. Southwesterly winds will be light to moderate.",
-          "tonight": "A wet night with outbreaks of rain becoming widespread and persistent early on, and turning heavy at times. Lowest temperatures of 7 to 11 degrees, mildest in the southeast, in light to moderate southwesterly winds.",
-          "tomorrow": "St. Stephen's Day will be wet to start with the rain clearing southeastwards through the afternoon. Turning brighter with scattered showers and sunny spells following. Some of the showers may be heavy with a chance of hail. Cooler than previous days with highest afternoon temperatures of 6 to 9 degrees, in moderate to fresh southwest to west winds. There will again be a risk of wave overtopping at times of high tide.",
-          "solar_uv": "Low."
+          "issued": "2026-12-26T07:30:00+00:00",
+          "today": "Today (St. Stephen's Day) will start off wet across Leinster, with rain in most areas. Rain will gradually clear southeastwards through the morning, with sunny spells and showers following from the west, some heavy and with the chance of hail. Becoming colder and fresher as rain clears with afternoon temperatures of 7 to 9 degrees and moderate to fresh west to southwest winds. Due to the Christmas Eve supermoon, tides are much higher than normal. There's a chance of wave overtopping at times of high tide.",
+          "tonight": "Tonight will start off with clear spells and scattered showers. Cloud will increase from the southwest overnight. Lowest temperatures of 1 to 5 degrees with light to moderate southwesterly winds.",
+          "tomorrow": "Sunday will be mostly cloudy and breezy with patchy rain, drizzle, and mist. A few bright intervals possible also. Highest temperatures of 9 to 11 degrees, with fresh westerly winds.",
+          "solar_uv": "Low"
         }
       ]
     }
