@@ -3,10 +3,10 @@
     {
       "regions": [
         {
-          "issued": "2026-12-26T07:30:00+00:00",
-          "today": "Today (St. Stephen's Day) will start off wet across Leinster, with rain in most areas. Rain will gradually clear southeastwards through the morning, with sunny spells and showers following from the west, some heavy and with the chance of hail. Becoming colder and fresher as rain clears with afternoon temperatures of 7 to 9 degrees and moderate to fresh west to southwest winds. Due to the Christmas Eve supermoon, tides are much higher than normal. There's a chance of wave overtopping at times of high tide.",
-          "tonight": "Tonight will start off with clear spells and scattered showers. Cloud will increase from the southwest overnight. Lowest temperatures of 1 to 5 degrees with light to moderate southwesterly winds.",
-          "tomorrow": "Sunday will be mostly cloudy and breezy with patchy rain, drizzle, and mist. A few bright intervals possible also. Highest temperatures of 9 to 11 degrees, with fresh westerly winds.",
+          "issued": "2026-12-26T16:00:00+00:00",
+          "today": "A rather cool evening, with clear spells and scattered blustery showers, in moderate to fresh west to southwesterly winds. Some of the showers will be heavy with the chance of hail.\\n\\nDue to the Christmas Eve supermoon, tides are much higher than normal. There's a chance of wave overtopping at times of high tide.",
+          "tonight": "There will be some clear spells and scattered showers early tonight. Cloud will increase later and patchy light rain and drizzle will spread from the west towards dawn. Lowest temperatures will fall to between 2 and 5 degrees early on, with light to moderate southwesterly winds.",
+          "tomorrow": "Tomorrow, Sunday, will be breezy and cloudy with patchy rain, drizzle, and mist. Highest temperatures of 9 to 11 degrees, with fresh and gusty westerly winds.",
           "solar_uv": "Low"
         }
       ]
