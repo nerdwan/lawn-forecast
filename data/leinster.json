@@ -3,10 +3,9 @@
     {
       "regions": [
         {
-          "issued": "2026-12-27T06:00:00+00:00",
-          "today": "It'll become rather windy today and it'll be mostly cloudy with just a little patchy light rain, drizzle and mist, but generally plenty of dry weather for much of the day. Later in the day, more persistent rain and drizzle will start to move southwards. Highest temperatures of 10 to 12 degrees with westerly winds increasing fresh to strong and gusty.",
-          "tonight": "Scattered outbreaks of light rain and drizzle will continue to spread southwards early tonight, with clear spells and scattered showers following. Lowest temperatures of 4 to 8 degrees in moderate to fresh westerly winds.",
-          "tomorrow": "Tomorrow, Monday, will be a bright day with sunny spells and it'll be dry for most, with just the odd isolated shower around. Highest temperatures of 7 to 10 degrees in mostly moderate, occasionally fresh, westerly winds, backing southwest to west later, becoming lighter further to the south and southeast.",
+          "issued": "2026-12-27T17:00:00+00:00",
+          "tonight": "Cloudy with scattered light rain and drizzle moving southwards this evening and early tonight. Clear spells and well scattered showers will follow. Lowest temperatures of 4 to 8 degrees in moderate to fresh westerly winds.",
+          "tomorrow": "Tomorrow, Monday, will be a bright day with sunny spells. Dry apart from an isolated shower or two. A cooler day with highest temperatures of 7 to 10 degrees in mostly moderate, occasionally fresh, westerly winds.",
           "solar_uv": "Low."
         }
       ]
