@@ -3,10 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2026-12-28T17:30:00+00:00",
-          "tonight": "A mix of cloud, clear spells and isolated showers this evening and tonight. Overnight lows of 4 to 8 degrees in moderate to fresh, southwesterly winds.",
-          "tomorrow": "Breezy and quite cloudy tomorrow, Tuesday, with some scattered showers to start. Outbreaks of rain developing in the afternoon, possibly heavy, clearing to the southeast later. Highest temperatures of 8 to 11 degrees in moderate to fresh and gusty southwesterly winds.",
-          "solar_uv": "Low"
+          "issued": "2026-12-29T06:00:00+00:00",
+          "today": "Starting off mostly dry with some brighter spells too, before scattered showers or more persistent spells of rain and drizzle develop through the afternoon. Becoming breezy too with moderate to fresh and gusty southwesterly winds developing. Highest temperatures of 8 to 11 degrees.",
+          "tonight": "Breezy with a mix of clear spells and a few showers. Turning colder than previous nights with lowest temperatures of 1 to 4 degrees, with moderate to fresh and gusty southwesterly winds.",
+          "tomorrow": "A cold and breezy day with sunny spells and scattered showers, some of which will be heavy. Some sleet is possible on higher ground too. The showers will become more isolated later in the day. Highest temperatures of just 3 to 6 degrees, with moderate to fresh and gusty southwest to west winds.",
+          "solar_uv": "Low."
         }
       ]
     }
