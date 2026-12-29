@@ -3,11 +3,10 @@
     {
       "regions": [
         {
-          "issued": "2026-12-28T05:30:00+00:00",
-          "today": "Today will be a bright day with sunny spells. Dry apart from the odd isolated shower. A cooler day with highest temperatures of 7 to 11 degrees in light to moderate, occasionally fresh, westerly winds, backing southwest to west later.",
-          "tonight": "Tonight will bring clear spells and isolated showers. Lowest temperatures of 4 to 9 degrees in light to moderate southwesterly winds.",
-          "tomorrow": "Breezy tomorrow, Tuesday and rather cloudy generally, with some scattered outbreaks of rain and drizzle, clearing southeastwards later with some clear spells and scattered showers following later in the evening. Highest temperatures of 7 to 11 degrees in moderate to fresh and gusty southwesterly winds.",
-          "solar_uv": "Low."
+          "issued": "2026-12-28T17:30:00+00:00",
+          "tonight": "A mix of cloud, clear spells and isolated showers this evening and tonight. Overnight lows of 4 to 8 degrees in moderate to fresh, southwesterly winds.",
+          "tomorrow": "Breezy and quite cloudy tomorrow, Tuesday, with some scattered showers to start. Outbreaks of rain developing in the afternoon, possibly heavy, clearing to the southeast later. Highest temperatures of 8 to 11 degrees in moderate to fresh and gusty southwesterly winds.",
+          "solar_uv": "Low"
         }
       ]
     }
