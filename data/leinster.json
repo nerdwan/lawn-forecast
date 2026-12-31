@@ -3,10 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2026-12-30T17:30:00+00:00",
-          "tonight": "Tonight showers will continue with clear spells at times too. Some showers may fall heavy at times or as sleet on higher ground. Frost of icy stretches are likely to set in locally, particularly under clear skies with lowest temperatures of 0 to 3 degrees in moderate to fresh westerly winds.",
-          "tomorrow": "Cold and blustery with strong and gusty northwest winds. After wet start with showery spells of rain, some of which will fall heavy at times with sleet possible on high ground. Through the afternoon, conditions will brighten up with sunny spells and scattered showers. It will be chilly for the day with highest temperatures of just 3 to 7 degrees.",
-          "solar_uv": "Low"
+          "issued": "2026-12-31T05:00:00+00:00",
+          "today": "Cold and blustery today, New Year\u2019s Eve, with sunny spells and showers, some heavy and prolonged this morning before becoming isolated through the afternoon. There is the chance of hail too and sleet on higher ground. Highest temperatures of just 4 to 7 degrees in moderate to fresh and gusty west or northwest winds. Winds will ease in the evening.",
+          "tonight": "Largely dry early tonight but turning cloudy from the west with rain developing, mainly over the southern half of the province, some of which will fall as sleet or possibly wet snow. Some mist and fog patches will form too in mostly light, occasionally moderate variable winds, increasing fresh to strong in southern areas later in the night. Lowest temperatures of 0 to 3 degrees.",
+          "tomorrow": "Tomorrow morning, the rain and sleet along with any frost, ice and fog will clear away as sunshine extends from the north with just isolated showers possible. Highest temperatures of 3 to 6 degrees in light to moderate northwesterly winds, stronger in southern areas at first.",
+          "solar_uv": "Low."
         }
       ]
     }
