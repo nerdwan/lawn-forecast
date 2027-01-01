@@ -3,11 +3,11 @@
     {
       "regions": [
         {
-          "issued": "2027-01-01T05:00:00+00:00",
-          "today": "A band of wintry rain slowly drifts off this morning leaving falls of sleet and snow on higher ground. Cool northerly air follows in behind bringing a mix of sunny spells and isolated showers, some of which wintry on higher ground. Highs of 4 to 7 degrees with northerly breezes.",
-          "tonight": "Clear spells and isolated showers this evening. More dry weather developing later in the night but staying rather cold with a northerly breeze and lows of -1 to 1 degrees with a touch of frost and ice possible.",
-          "tomorrow": "Another cold morning with a mix of sunny spells and isolated showers. Dry weather and sunshine developing through the afternoon but staying rather cold with highs of 3 to 6 degrees and an added windchill.",
-          "solar_uv": "Low"
+          "issued": "2027-01-01T16:30:00+00:00",
+          "today": "Cold for the rest of today in light to moderate west to northwest winds. It will be apart from a few isolated showers. The showers will mainly affect northern parts and will turn wintry on higher ground.",
+          "tonight": "Cold tonight with clear spells and light to moderate west to northwest winds. Largely dry for a time with isolated showers. A band of showers will spread from the north overnight and some will turn wintry, especially on higher ground. Lowest temperatures of -1 to 1 degrees with patchy frost and ice. Isolated fog patches may form also.",
+          "tomorrow": "Another cold day on Saturday with a mix of cloud and sunny spells. Isolated showers, some wintry, will die out during the morning. Highest temperatures of 3 to 6 degrees in mostly moderate northwest winds, which will ease through the afternoon.",
+          "solar_uv": "Low."
         }
       ]
     }
